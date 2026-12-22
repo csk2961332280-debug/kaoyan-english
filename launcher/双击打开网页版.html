@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ba101b">
+<title>研墨 · 考研英语真题模考（普通版）</title>
+<link rel="icon" href="网页资源/assets/logo.svg">
+<style>
+ body{margin:0;display:grid;place-items:center;min-height:100vh;background:#faf7f2;color:#35252b;font:17px/1.9 system-ui,"Microsoft YaHei",sans-serif}
+ main{max-width:30em;margin:28px}h1{font:bold 34px/1.35 "Noto Serif SC",serif}
+ a{display:inline-block;padding:.5em 1.4em;border-radius:10px;background:#b41019;color:white;text-decoration:none}
+ p{color:#6d5b5b}img{height:52px;width:52px}
+ @media(prefers-color-scheme:dark){body{background:#181518;color:#fff5ef}p{color:#d7c9c4}}
+</style>
+</head>
+<body>
+<main>
+<img src="网页资源/assets/logo.svg" alt="">
+<h1>研墨英语模考</h1>
+<p>请将压缩包完整解压，把当前网页和「网页资源」文件夹放在一起，再用电脑浏览器打开。</p>
+<noscript><p>模考需要浏览器支持 JavaScript。</p></noscript>
+<a id="start" href="网页资源/index.html">进入真题库</a>
+</main>
+<script>
+const main=document.getElementById('start');
+const probe=new Image();
+probe.onload=()=>location.replace(main.href+location.hash);
+probe.src='网页资源/assets/logo.svg';
+</script>
+</body>
+</html>

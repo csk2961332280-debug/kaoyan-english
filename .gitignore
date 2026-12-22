@@ -1,0 +1,13 @@
+*.exe
+*.zip
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+dist/
+.vscode/
+.idea/
+*.json
+.env
+.env.*
